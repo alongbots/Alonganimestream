@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark" data-accent="purple">
+<html lang="en" data-theme="light" data-accent="purple">
 <head>
   <base href="/">
   <meta charset="UTF-8" />
   <meta name="referrer" content="origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>VexinStream — Watch Anime Free | by VenixRyzen</title>
+  <title>Along Stream — Watch Anime Free | by VenixRyzen</title>
   <meta name="description" content="Stream trending, airing, and classic anime free in HD with multi-source servers, Ad-Shield protection, XP leveling, and AniList sync. Created by VenixRyzen." />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="VexinStream" />
-  <meta property="og:title" id="og-title" content="VexinStream — Watch Anime Free | by VenixRyzen" />
+  <meta property="og:site_name" content="Along Stream" />
+  <meta property="og:title" id="og-title" content="Along Stream — Watch Anime Free | by VenixRyzen" />
   <meta property="og:description" id="og-description" content="Multi-source anime streaming web app with Ad-Shield, XP Leveling, Cosmetics, AniList auto-sync, and PWA install support. Created by VenixRyzen." />
   <meta property="og:image" id="og-image" content="https://s4.anilist.co/file/anilistcdn/media/anime/banner/16498-8jpFCOcDmneX.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" id="twitter-title" content="VexinStream — Watch Anime Free | by VenixRyzen" />
+  <meta name="twitter:title" id="twitter-title" content="Along Stream — Watch Anime Free | by VenixRyzen" />
   <meta name="twitter:description" id="twitter-description" content="Multi-source anime streaming web app with Ad-Shield, AniList auto-sync, and PWA support." />
   <meta name="twitter:image" id="twitter-image" content="https://s4.anilist.co/file/anilistcdn/media/anime/banner/16498-8jpFCOcDmneX.jpg" />
   <link rel="preconnect" href="https://graphql.anilist.co" crossorigin />
@@ -27,12 +27,13 @@
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="VexinStream" />
+  <meta name="apple-mobile-web-app-title" content="Along Stream" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%237c5cff'/%3E%3Cstop offset='100%25' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23090a0f'/%3E%3Cpath d='M16 16 L32 48 L48 16 H39 L32 32 L25 16 Z' fill='url(%23g)'/%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%237c5cff'/%3E%3Cstop offset='100%25' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='40' fill='%2308090e'/%3E%3Cpath d='M45 45 L90 135 L135 45 H110 L90 90 L70 45 Z' fill='url(%23g)'/%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./styles.css" />
   <link rel="stylesheet" href="./css/vexin-reanime-theme.css" />
   <link rel="stylesheet" href="./css/vexorbs-shop-fx.css" />
+  <link rel="stylesheet" href="./css/along-theme.css" />
 </head>
 <body>
   <!-- Desktop Left Side Rail -->
@@ -129,8 +130,8 @@
       <div class="header-inner">
         <div class="header-top-row">
           <div class="brand-group" onclick="resetHome()">
-            <div class="logo-mark mobile-only">V</div>
-            <div class="logo-text">Vexin<span>Stream</span></div>
+            <div class="logo-mark mobile-only">A</div>
+            <div class="logo-text">Along <span>Stream</span></div>
             <span class="creator-pill">by VenixRyzen</span>
             <span class="brave-badge" id="brave-badge">🦁 Brave</span>
           </div>
@@ -139,7 +140,7 @@
               <button type="button" class="lang-opt active" id="lang-en-btn" onclick="updateTitleLang('ENGLISH')">EN</button>
               <button type="button" class="lang-opt" id="lang-jp-btn" onclick="updateTitleLang('ROMAJI')">JP</button>
             </div>
-            <button class="install-btn" id="header-install-btn" onclick="triggerInstallPWA()" title="Install VexinStream App">📲<span class="install-btn-label"> Install</span></button>
+            <button class="install-btn" id="header-install-btn" onclick="triggerInstallPWA()" title="Install Along Stream App">📲<span class="install-btn-label"> Install</span></button>
             <button class="secondary hide-xs" id="maturity-pill-btn" onclick="switchTab('settings')" title="Content Maturity Filter">🛡️ SFW</button>
             <button class="secondary icon-btn header-settings-btn" onclick="switchTab('settings')" title="Settings &amp; Themes">⚙️</button>
             <button type="button" class="secondary hide-md" id="tv-mode-btn" onclick="toggleTvMode()" title="Toggle TV D-Pad Remote Mode">📺 TV</button>
@@ -163,7 +164,7 @@
 
     <div id="maturity-banner">
       <div class="maturity-inner">
-        <div style="font-size:0.84rem;"><strong>🔞 Content &amp; Maturity Preference:</strong> Choose whether VexinStream should hide Ecchi / suggestive titles by default:</div>
+        <div style="font-size:0.84rem;"><strong>🔞 Content &amp; Maturity Preference:</strong> Choose whether Along Stream should hide Ecchi / suggestive titles by default:</div>
         <div class="maturity-options">
           <button onclick="chooseInitialMaturity('SFW')">🛡️ Safe / SFW</button>
           <button class="secondary" onclick="chooseInitialMaturity('STANDARD')">Standard</button>
@@ -302,7 +303,7 @@
           </div>
           <div class="anime-details-box" id="anime-synopsis"></div>
           <div id="console-drawer">
-            <div class="label-sm">VexinStream Diagnostics Console:</div>
+            <div class="label-sm">Along Stream Diagnostics Console:</div>
             <div class="console-box" id="debug-console"></div>
           </div>
         </div>
@@ -431,7 +432,7 @@
         <div class="lb-toolbar">
           <div>
             <h2>🏆 Global Leaderboard</h2>
-            <p id="lb-subtitle">Top 50 public VexinStream profiles ranked by total XP</p>
+            <p id="lb-subtitle">Top 50 public Along Stream profiles ranked by total XP</p>
           </div>
           <div style="display:flex;gap:0.45rem;flex-wrap:wrap;align-items:center;">
             <button class="secondary" onclick="loadLeaderboard()">↻ Refresh</button>
@@ -523,9 +524,9 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <div style="max-width:440px;">
-          <div style="font-weight:800;font-size:1.05rem;margin-bottom:0.35rem;">Vexin<span style="color:var(--accent);">Stream</span></div>
+          <div style="font-weight:800;font-size:1.05rem;margin-bottom:0.35rem;">Along <span style="color:var(--accent);">Stream</span></div>
           <p style="color:var(--muted);font-size:0.78rem;line-height:1.5;">
-            Multi-source anime streaming hub with direct HLS playback, AniList progress sync, and customizable profiles. VexinStream does not host any media files on its own servers.
+            Multi-source anime streaming hub with direct HLS playback, AniList progress sync, and customizable profiles. Along Stream does not host any media files on its own servers.
           </p>
         </div>
         <div>
@@ -547,7 +548,7 @@
   <div id="mobile-more-sheet" class="mobile-more-sheet" hidden onclick="if(event.target===this) toggleMobileMoreSheet(false)">
     <div class="mobile-more-panel">
       <div class="mobile-more-head">
-        <strong>Explore VexinStream</strong>
+        <strong>Explore Along Stream</strong>
         <button type="button" class="secondary icon-btn" onclick="toggleMobileMoreSheet(false)" aria-label="Close">✕</button>
       </div>
       <div class="mobile-more-grid">
@@ -581,11 +582,11 @@
   <!-- Settings Modal (fallback mirror for legacy calls) -->
   <div class="modal-backdrop" id="settings-modal" onclick="if(event.target===this) closeSettingsModal()">
     <div class="modal">
-      <h3>⚙️ VexinStream Settings</h3>
+      <h3>⚙️ Along Stream Settings</h3>
       <p>Customize content maturity, title language, per-server sandbox memory, playback, and themes.</p>
       <div class="modal-actions">
         <div class="setting-row" id="settings-install-row" style="display:none;">
-          <div><div class="setting-label">📲 Install VexinStream App</div><div class="setting-sub">Add to Home Screen / Desktop standalone app</div></div>
+          <div><div class="setting-label">📲 Install Along Stream App</div><div class="setting-sub">Add to Home Screen / Desktop standalone app</div></div>
           <button onclick="closeSettingsModal(); triggerInstallPWA();">Install</button>
         </div>
         <div class="setting-row">
@@ -627,7 +628,7 @@
           <button class="secondary" id="setting-theme-btn" onclick="toggleTheme()">Dark Mode</button>
         </div>
         <div class="setting-row" style="flex-direction:column;align-items:flex-start;">
-          <div><div class="setting-label">Accent Theme Color</div><div class="setting-sub">Personalize VexinStream's highlight color</div></div>
+          <div><div class="setting-label">Accent Theme Color</div><div class="setting-sub">Personalize Along Stream's highlight color</div></div>
           <div class="swatch-row" id="accent-swatches">
             <div class="swatch" data-color="purple" style="background:#7c5cff;" title="Vexin Purple" onclick="setAccent('purple')"></div>
             <div class="swatch" data-color="cyan" style="background:#06b6d4;" title="Cyber Cyan" onclick="setAccent('cyan')"></div>
@@ -645,8 +646,8 @@
   <!-- iOS Safari Install Modal -->
   <div class="modal-backdrop" id="ios-install-modal" onclick="if(event.target===this) closeIosModal()">
     <div class="modal">
-      <h3>📲 Install VexinStream on iPhone / iPad</h3>
-      <p>Follow these 2 quick taps in Safari to add VexinStream as a full-screen app:</p>
+      <h3>📲 Install Along Stream on iPhone / iPad</h3>
+      <p>Follow these 2 quick taps in Safari to add Along Stream as a full-screen app:</p>
       <div class="modal-actions">
         <div class="ios-step"><strong>1.</strong> Tap the <strong>Share</strong> icon (square with an up arrow <strong>⍐</strong>) in Safari's bar.</div>
         <div class="ios-step"><strong>2.</strong> Scroll down and tap <strong>"Add to Home Screen"</strong>, then tap <strong>Add</strong>.</div>
@@ -658,7 +659,7 @@
   <!-- Sign-In Modal -->
   <div class="modal-backdrop" id="auth-modal" onclick="if(event.target===this) closeAuthModal()">
     <div class="modal">
-      <h3 id="modal-title">Sign In to VexinStream</h3>
+      <h3 id="modal-title">Sign In to Along Stream</h3>
       <p id="modal-desc">Connect your cloud account to earn XP, unlock level-gated cosmetics, and climb the leaderboard.</p>
       <div class="modal-actions" id="modal-body"></div>
     </div>
